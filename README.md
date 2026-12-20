@@ -44,8 +44,8 @@ The cases are in English only.
 - **Not required:** network, color screen, physical buttons (page-turn buttons work if present).
 - **Layout:** checked with KOReader's own widgets in a simulated framebuffer, at 25 screen
   sizes from 320x480 to 2160x2880.
-- **Tested on real devices:** Kobo Libra Colour. If you use another device, please report how it
-  works, with your KOReader version, in an issue.
+- **Tested on real devices:** Kobo Libra Colour with KOReader 2026.07.1. If you use
+  another device, please report how it works, with your KOReader version, in an issue.
 
 ## Files
 - `engine.lua` generates and solves the puzzles
